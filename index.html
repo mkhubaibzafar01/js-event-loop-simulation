@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>js-event-loop-simulation</title>
+    <link rel="styleSheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+
+        <header>
+            <h1>🍔 Flash Delivery <span class="badge">Async JS Pro</span></h1>
+            <p>Event Loop, Promises & Queues in Action</p>
+        </header>
+
+        <main>
+            <section class="controls">
+                    <button id="orderBtn" class="btn-primary">Place Burger Order 🚀</button>
+            </section>
+
+            <section class="display-grid">
+            <div class="card status-card">
+                <h3>Order Timeline</h3>
+                <ul id="statusList">
+                      <li class="info">Click the button to start...</li>
+                </ul> 
+            </div>
+
+            <div class="card queue-card">
+                <h3>Live Queues</h3>
+                <div class="queue-item">
+                    <span>Microtask Queue (High):</span>
+                    <div id="microtask Queue" class="queue-box">
+                         Empty
+                    </div>
+
+                    <div class="queue-item">
+                        <span>Callback Queue (Low):</span>
+                        <div id="callbackQueue" class="queue-box">
+                             Empty
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+                 
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
